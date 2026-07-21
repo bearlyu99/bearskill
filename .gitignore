@@ -1,0 +1,8 @@
+.DS_Store
+*.bak
+.env
+node_modules/
+
+# 隐私（bear-knowledge 代号机制，永不入库）
+代号映射.md
+00-隐私/

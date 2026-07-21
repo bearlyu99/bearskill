@@ -1,0 +1,32 @@
+{
+  "name": "bear-skills",
+  "owner": {
+    "name": "bearlyu99"
+  },
+  "metadata": {
+    "description": "给做生意、做内容的人的 AI skill 库。第一个 skill：bear-knowledge——把散落的生意素材变成 AI 信得过、随时可取、能喂给写作的知识库。",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "bear-knowledge",
+      "description": "Bear 的生意知识库。把做生意、做内容的人散落的素材变成 AI 能稳定查找、随时取用、并且信得过的知识库；支持建/存/查/喂/体检，内置真源红线、路由收口、级联同步三条治理纪律和隐私代号。",
+      "source": "./",
+      "strict": false,
+      "version": "0.1.0",
+      "category": "workflow-infrastructure",
+      "keywords": [
+        "knowledge-base",
+        "source-of-truth",
+        "business",
+        "content-creation",
+        "anti-ai-slop",
+        "local-files",
+        "chinese"
+      ],
+      "skills": [
+        "./skills/bear-knowledge"
+      ]
+    }
+  ]
+}
