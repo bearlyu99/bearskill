@@ -4,8 +4,8 @@
     "name": "bearlyu99"
   },
   "metadata": {
-    "description": "给做生意、做内容的人的 AI skill 库。第一个 skill：bear-knowledge——把散落的生意素材变成 AI 信得过、随时可取、能喂给写作的知识库。",
-    "version": "0.1.0"
+    "description": "给做生意、做内容的人的 AI skill 库：bear-knowledge 管本地生意知识库，bear-getnote 管 Get笔记/得到大脑录音安全导出。",
+    "version": "0.2.0"
   },
   "plugins": [
     {
@@ -26,6 +26,26 @@
       ],
       "skills": [
         "./skills/bear-knowledge"
+      ]
+    },
+    {
+      "name": "bear-getnote",
+      "description": "Bear 的 Get笔记/得到大脑连接与录音导出工具。引导客户本人配置 API Key/Client ID，本地安全保存凭证，并按日期导出录音音频、转写、原始 JSON、manifest 和 index。",
+      "source": "./",
+      "strict": false,
+      "version": "0.1.0",
+      "category": "workflow-infrastructure",
+      "keywords": [
+        "getnote",
+        "biji",
+        "audio-export",
+        "transcript",
+        "openapi",
+        "recordings",
+        "chinese"
+      ],
+      "skills": [
+        "./skills/bear-getnote"
       ]
     }
   ]

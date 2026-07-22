@@ -1,7 +1,11 @@
 .DS_Store
 *.bak
 .env
+*.env
+.getnote.env
 node_modules/
+outputs/
+dist/
 
 # 隐私（bear-knowledge 代号机制，永不入库）
 代号映射.md

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Bear Getnote"
+  short_description: "客户自助配置Get笔记凭证，并导出录音和转写"
+  default_prompt: "Use $bear-getnote to guide a client through Get笔记 API setup and export recordings for 2026-07-22."
+
+policy:
+  allow_implicit_invocation: true
